@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>นโยบายความเป็นส่วนตัว (Privacy Policy) - หมากฮอสไทย AI</title>
-  <meta name="description" content="นโยบายความเป็นส่วนตัวและข้อตกลงการใช้งานของแอปพลิเคชัน หมากฮอสไทย AI (Mak-hos Thai Checkers)">
+  <title>นโยบายความเป็นส่วนตัว (Privacy Policy) - หมากฮอสไทย AI (Mak-hos Thai Checkers)</title>
+  <meta name="description" content="นโยบายความเป็นส่วนตัวและข้อตกลงการใช้งานของแอปพลิเคชัน หมากฮอสไทย AI (Mak-hos Thai Checkers Privacy Policy & Terms of Use)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -42,27 +42,46 @@
       padding: 32px 16px 48px;
     }
 
+    /* Language visibility toggle */
+    body[data-lang="th"] .lang-en {
+      display: none !important;
+    }
+    body[data-lang="en"] .lang-th {
+      display: none !important;
+    }
+
     .container {
       width: 100%;
       max-width: 760px;
       margin: 0 auto;
     }
 
+    /* Header Card */
     .header-card {
       background: linear-gradient(135deg, rgba(6, 78, 59, 0.7) 0%, rgba(15, 23, 42, 0.95) 60%, rgba(17, 24, 39, 0.98) 100%);
       border: 1px solid var(--card-border);
       border-radius: 20px;
-      padding: 28px 24px;
+      padding: 24px;
       box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.5), 0 0 20px var(--emerald-glow);
       display: flex;
       align-items: center;
-      gap: 18px;
+      justify-content: space-between;
+      gap: 16px;
       margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex: 1;
+      min-width: 240px;
     }
 
     .icon-box {
-      width: 54px;
-      height: 54px;
+      width: 52px;
+      height: 52px;
       border-radius: 16px;
       background: rgba(16, 185, 129, 0.15);
       border: 1px solid rgba(16, 185, 129, 0.35);
@@ -74,12 +93,12 @@
     }
 
     .icon-box svg {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
     }
 
     .header-text h1 {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: #a7f3d0;
       letter-spacing: -0.01em;
@@ -87,11 +106,48 @@
     }
 
     .header-text p {
-      font-size: 0.85rem;
+      font-size: 0.825rem;
       color: rgba(167, 243, 208, 0.8);
-      margin-top: 4px;
+      margin-top: 3px;
     }
 
+    /* Language Switcher */
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--text-main);
+    }
+
+    .lang-btn.active {
+      background: var(--emerald-bright);
+      color: #06281e;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35);
+    }
+
+    /* Summary Callout */
     .summary-badge {
       background: rgba(6, 78, 59, 0.3);
       border: 1px solid rgba(16, 185, 129, 0.35);
@@ -123,6 +179,7 @@
       color: rgba(167, 243, 208, 0.85);
     }
 
+    /* Sections */
     .sections-list {
       display: flex;
       flex-direction: column;
@@ -168,11 +225,13 @@
       line-height: 1.65;
     }
 
+    /* Color-coded icons */
     .icon-emerald { color: #34d399; }
     .icon-amber { color: #fbbf24; }
     .icon-cyan { color: #38bdf8; }
     .icon-indigo { color: #a5b4fc; }
 
+    /* Footer Info */
     .footer-card {
       background: rgba(15, 23, 42, 0.75);
       border: 1px solid rgba(51, 65, 85, 0.5);
@@ -208,7 +267,7 @@
 
     .badge-pill {
       display: inline-block;
-      padding: 2px 8px;
+      padding: 2px 10px;
       border-radius: 9999px;
       background: rgba(16, 185, 129, 0.15);
       color: var(--emerald-light);
@@ -223,8 +282,8 @@
         padding: 16px 12px 32px;
       }
       .header-card {
-        padding: 20px 16px;
-        gap: 14px;
+        padding: 18px 16px;
+        gap: 12px;
       }
       .icon-box {
         width: 44px;
@@ -235,67 +294,107 @@
         height: 22px;
       }
       .header-text h1 {
-        font-size: 1.1rem;
+        font-size: 1.05rem;
       }
       .card {
-        padding: 16px 16px;
+        padding: 16px;
+      }
+      .lang-switcher {
+        margin-left: auto;
       }
     }
   </style>
 </head>
-<body>
+<body data-lang="th">
   <div class="container">
+    <!-- Header -->
     <header class="header-card">
-      <div class="icon-box">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-          <path d="m9 12 2 2 4-4"/>
-        </svg>
+      <div class="header-left">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="header-text">
+          <h1>
+            <span class="lang-th">นโยบายความเป็นส่วนตัว (Privacy Policy)</span>
+            <span class="lang-en">Privacy Policy &amp; Terms of Use</span>
+          </h1>
+          <p>Mak-hos Thai Checkers Privacy &amp; Data Safety Policy</p>
+        </div>
       </div>
-      <div class="header-text">
-        <h1>นโยบายความเป็นส่วนตัว (Privacy Policy)</h1>
-        <p>Mak-hos Thai Checkers Privacy &amp; Data Safety Policy</p>
+
+      <!-- Language Toggle Buttons -->
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-th" class="lang-btn active" onclick="setLanguage('th')">ไทย</button>
+        <button type="button" id="btn-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
       </div>
     </header>
 
+    <!-- Summary Box -->
     <div class="summary-badge">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="12" cy="12" r="10"/>
         <path d="m9 12 2 2 4-4"/>
       </svg>
       <div>
-        <h2>นโยบายความเป็นส่วนตัวและข้อตกลงการใช้งาน (Privacy Policy &amp; Terms of Use)</h2>
-        <p>แอปพลิเคชัน <strong>หมากฮอสไทย AI (Mak-hos Thai Checkers &mdash; com.makhos.thaicheckers)</strong> ให้ความสำคัญสูงสุดกับความปลอดภัย ความเป็นส่วนตัว และความโปร่งใสของผู้เล่น</p>
+        <h2>
+          <span class="lang-th">นโยบายความเป็นส่วนตัวและข้อตกลงการใช้งาน (Privacy Policy &amp; Terms of Use)</span>
+          <span class="lang-en">Official Privacy Policy &amp; Data Safety Commitment</span>
+        </h2>
+        <p class="lang-th">
+          แอปพลิเคชัน <strong>หมากฮอสไทย AI (Mak-hos Thai Checkers &mdash; com.makhos.thaicheckers)</strong> ให้ความสำคัญสูงสุดกับความปลอดภัย ความเป็นส่วนตัว และความโปร่งใสของผู้เล่น
+        </p>
+        <p class="lang-en">
+          <strong>Mak-hos Thai Checkers AI (com.makhos.thaicheckers)</strong> is committed to protecting your privacy, security, and transparency while enjoying our application.
+        </p>
       </div>
     </div>
 
+    <!-- Sections -->
     <main class="sections-list">
+      <!-- Section 1 -->
       <section class="card">
         <div class="card-header">
           <svg class="icon-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
             <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
           </svg>
-          <h3>1. การไม่จัดเก็บข้อมูลส่วนบุคคล (Zero Personal Data Collection)</h3>
+          <h3>
+            <span class="lang-th">1. การไม่จัดเก็บข้อมูลส่วนบุคคล (Zero Personal Data Collection)</span>
+            <span class="lang-en">1. Zero Personal Data Collection</span>
+          </h3>
         </div>
-        <p>
+        <p class="lang-th">
           แอปพลิเคชันนี้ไม่มีเซิร์ฟเวอร์ภายนอก และไม่มีการรวบรวม บันทึก หรือจัดเก็บข้อมูลที่สามารถระบุตัวตนได้ (เช่น ชื่อ, อีเมล, รายชื่อติดต่อ หรือตำแหน่งที่อยู่) ข้อมูลเดียวที่เกิดขึ้นคือสถิติผลการเล่นและการตั้งค่า ซึ่งจะถูกบันทึกไว้ในหน่วยความจำเครื่อง (Local Storage) ของคุณเท่านั้น หากคุณลบแอปพลิเคชัน ข้อมูลเหล่านี้จะถูกลบทิ้งอย่างถาวรโดยอัตโนมัติ
+        </p>
+        <p class="lang-en">
+          This application operates offline on your device without external servers. We do not collect, store, or transmit any personally identifiable information (such as your name, email address, contacts, or precise location). Game statistics and user preferences are stored locally on your device (Local Storage) and are permanently deleted automatically if you uninstall the application.
         </p>
       </section>
 
+      <!-- Section 2 -->
       <section class="card">
         <div class="card-header">
           <svg class="icon-amber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect width="14" height="20" x="5" y="2" rx="2" ry="2"/>
             <path d="M12 18h.01"/>
           </svg>
-          <h3>2. บริการโฆษณา (Third-Party Advertising)</h3>
+          <h3>
+            <span class="lang-th">2. บริการโฆษณา (Third-Party Advertising)</span>
+            <span class="lang-en">2. Third-Party Advertising (Google AdMob)</span>
+          </h3>
         </div>
-        <p>
+        <p class="lang-th">
           แอปพลิเคชันนี้ใช้บริการโฆษณาแบนเนอร์จากเครือข่ายที่ได้มาตรฐาน (Google AdMob) ผู้ให้บริการโฆษณาอาจใช้รหัสระบุอุปกรณ์ที่ไม่ระบุชื่อ (Advertising ID) เพื่อแสดงโฆษณาที่เหมาะสม ผู้ใช้สามารถจัดการ ตั้งค่า หรือปิดกั้นการติดตามโฆษณาได้ด้วยตนเองโดยตรงผ่านการตั้งค่าบัญชี Google บนอุปกรณ์ของคุณ
+        </p>
+        <p class="lang-en">
+          This application displays banner advertisements provided by Google AdMob via Google Play services. Google AdMob may access your device's resettable Android Advertising ID (AAID) for advertising, analytics, and fraud prevention purposes. You can reset or delete your Advertising ID and manage ad personalization at any time in your Android device's Google settings.
         </p>
       </section>
 
+      <!-- Section 3 -->
       <section class="card">
         <div class="card-header">
           <svg class="icon-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -303,55 +402,123 @@
             <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
             <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
           </svg>
-          <h3>3. วัตถุประสงค์เพื่อความบันเทิง (Intended Use)</h3>
+          <h3>
+            <span class="lang-th">3. วัตถุประสงค์เพื่อความบันเทิง (Intended Use)</span>
+            <span class="lang-en">3. Intended Use &amp; Entertainment Purpose</span>
+          </h3>
         </div>
-        <p>
+        <p class="lang-th">
           แอปพลิเคชันนี้จัดทำขึ้นเพื่อการฝึกสมอง ความบันเทิง และการพักผ่อนหย่อนใจเท่านั้น ระบบการเล่น แต้ม สถิติ หรือกระดานหมากภายในเกม เป็นเพียงองค์ประกอบสำหรับการประมวลผลเพื่อความสนุกสนานภายในแอปพลิเคชัน ไม่มีความเกี่ยวข้องกับมูลค่าทางการเงินจริง และไม่สามารถนำไปอ้างอิงเพื่อแลกเปลี่ยนเป็นทรัพย์สินหรือเงินสดใดๆ ได้
+        </p>
+        <p class="lang-en">
+          This application is designed strictly for brain training, strategic recreation, and entertainment purposes. All in-game scores, match statistics, and board results exist solely for gameplay enjoyment. They hold no real-world monetary value and cannot be exchanged for cash, prizes, or any real-world assets.
         </p>
       </section>
 
+      <!-- Section 4 -->
       <section class="card">
         <div class="card-header">
           <svg class="icon-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
           </svg>
-          <h3>4. นโยบายความเป็นส่วนตัวของเด็ก (Children’s Privacy)</h3>
+          <h3>
+            <span class="lang-th">4. นโยบายความเป็นส่วนตัวของเด็ก (Children’s Privacy)</span>
+            <span class="lang-en">4. Children’s Privacy (General Audience 13+)</span>
+          </h3>
         </div>
-        <p>
+        <p class="lang-th">
           แอปพลิเคชันนี้ออกแบบมาสำหรับผู้ใช้ทั่วไปที่มีอายุ 13 ปีขึ้นไป (General Audience 13+) โดยแอปพลิเคชันไม่มีระบบสมัครสมาชิก และไม่มีเจตนาในการเก็บรวบรวมข้อมูลส่วนบุคคลใดๆ จากเด็กที่มีอายุต่ำกว่า 13 ปี หรือผู้ใช้งานในทุกช่วงวัยอย่างเด็ดขาด
+        </p>
+        <p class="lang-en">
+          This application is intended for a general audience aged 13 and older (General Audience 13+). The application does not require user registration and never knowingly collects personal information from children under the age of 13 or users of any age group.
         </p>
       </section>
 
+      <!-- Section 5 -->
       <section class="card">
         <div class="card-header">
           <svg class="icon-indigo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
             <path d="m9 12 2 2 4-4"/>
           </svg>
-          <h3>5. ข้อสงวนสิทธิ์การใช้งาน (Disclaimer)</h3>
+          <h3>
+            <span class="lang-th">5. ข้อสงวนสิทธิ์การใช้งาน (Disclaimer)</span>
+            <span class="lang-en">5. Disclaimer of Warranties</span>
+          </h3>
         </div>
-        <p>
+        <p class="lang-th">
           แอปพลิเคชันนี้ให้บริการตามสภาพ (AS-IS) ระบบทำงานบนอุปกรณ์ของผู้ใช้โดยตรง ผู้พัฒนาได้ตั้งใจและพยายามพัฒนาแอปพลิเคชันให้มีความปลอดภัยและเสถียรที่สุด อย่างไรก็ตาม ผู้พัฒนาขอสงวนสิทธิ์ไม่รับผิดชอบต่อความเสียหายทางเทคนิค หรือปัญหาอันเกิดจากปัจจัยภายนอก (เช่น สภาพอุปกรณ์ ฮาร์ดแวร์ของผู้ใช้ หรือเนื้อหาโฆษณาจากบุคคลที่สาม)
+        </p>
+        <p class="lang-en">
+          This application is provided on an "AS-IS" basis and runs directly on your device. While the developer strives to ensure maximum stability and security, the developer assumes no liability for technical issues, hardware incompatibilities, or third-party advertisement content.
         </p>
       </section>
 
+      <!-- Section 6: Contact & Metadata -->
       <section class="footer-card">
-        <h3>6. การติดต่อผู้พัฒนา (Feedback &amp; Support)</h3>
-        <p>
-          หากคุณพบข้อผิดพลาดของระบบเกม (Bug) หรือมีข้อเสนอแนะเพื่อช่วยพัฒนาปรับปรุงแอปพลิเคชันให้ดียิ่งขึ้น สามารถส่งความคิดเห็นหรือให้คะแนนได้ผ่านหน้ารายการแอปพลิเคชันบน Google Play Store หรือติดต่อทางอีเมลผู้พัฒนา
+        <h3>
+          <span class="lang-th">6. การติดต่อผู้พัฒนา (Feedback &amp; Support)</span>
+          <span class="lang-en">6. Contact &amp; Developer Support</span>
+        </h3>
+        <p class="lang-th">
+          หากคุณพบข้อผิดพลาดของระบบเกม (Bug) หรือมีข้อเสนอแนะเพื่อช่วยพัฒนาปรับปรุงแอปพลิเคชันให้ดียิ่งขึ้น สามารถส่งความคิดเห็นหรือให้คะแนนได้ผ่านหน้ารายการแอปพลิเคชันบน Google Play Store หรือติดต่อผู้พัฒนาโดยตรงทางอีเมล: <strong style="color: #34d399;">jitsupha.info@gmail.com</strong>
         </p>
-        <p>
+        <p class="lang-en">
+          If you encounter any bugs or have suggestions to help improve the application, please leave a review on the Google Play Store or contact the developer directly via email: <strong style="color: #34d399;">jitsupha.info@gmail.com</strong>
+        </p>
+        <p class="lang-th">
           ผู้พัฒนาขอสงวนสิทธิ์ในการปรับปรุงนโยบายนี้ตามความเหมาะสมเพื่อให้สอดคล้องกับกฎเกณฑ์สากลและการพัฒนาแอปพลิเคชัน โดยจะระบุวันที่อัปเดตล่าสุดไว้เสมอ
+        </p>
+        <p class="lang-en">
+          The developer reserves the right to update this privacy policy as needed to remain compliant with international standards and platform guidelines, with the latest revision date clearly indicated below.
         </p>
         <div>
           <span class="badge-pill">Google Play &amp; Google AdMob Policy Compliant</span>
         </div>
         <div class="footer-meta">
-          <div>อัปเดตล่าสุด: พฤศจิกายน 2026 (November 2026)</div>
-          <div>© 2026 Theerawat (Mak-hos Thai Checkers AI). All rights reserved. สงวนลิขสิทธิ์ตามกฎหมาย</div>
+          <div>
+            <span class="lang-th">อัปเดตล่าสุด: พฤศจิกายน 2026 (Last Updated: November 2026)</span>
+            <span class="lang-en">Last Updated: November 2026</span>
+          </div>
+          <div>
+            <span class="lang-th">© 2026 Theerawat (Mak-hos Thai Checkers AI). All rights reserved. สงวนลิขสิทธิ์ตามกฎหมาย</span>
+            <span class="lang-en">© 2026 Theerawat (Mak-hos Thai Checkers AI). All rights reserved.</span>
+          </div>
         </div>
       </section>
     </main>
   </div>
+
+  <script>
+    function setLanguage(lang) {
+      var validLang = lang === 'en' ? 'en' : 'th';
+      document.body.setAttribute('data-lang', validLang);
+      document.documentElement.setAttribute('lang', validLang);
+      var btnTh = document.getElementById('btn-th');
+      var btnEn = document.getElementById('btn-en');
+      if (btnTh && btnEn) {
+        btnTh.classList.toggle('active', validLang === 'th');
+        btnEn.classList.toggle('active', validLang === 'en');
+      }
+      try {
+        localStorage.setItem('makhos_privacy_lang', validLang);
+      } catch (e) {}
+    }
+
+    (function initLanguage() {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get('lang');
+        if (urlLang === 'en' || urlLang === 'th') {
+          setLanguage(urlLang);
+          return;
+        }
+        var saved = localStorage.getItem('makhos_privacy_lang');
+        if (saved === 'en' || saved === 'th') {
+          setLanguage(saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>
